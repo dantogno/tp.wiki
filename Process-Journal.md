@@ -12,5 +12,7 @@
 * I also think you could make a game about walking through walls, like Nightcrawler from Marvel, for example.
 # 10/24/2019
 * Was able to get Unity samples working on the Oculus Quest. Turns out Android dev is much easier post Unity 2019, as the JDK / Android SDK can be automatically downloaded and configured in Unity Hub. That's great!
+# 10/25/2019
+* Created initial [gameplay walkthrough plan](https://github.com/dantogno/tp/wiki/Gameplay-Walkthrough)
 # 10/26/2019
 * Initial project repo creation. I have a bit of a backlog of design conversation I can fill in, mainly reflecting conversation I posted on a Slack server to get feedback from trusted collaborators.
