@@ -16,3 +16,9 @@
 * Created initial [gameplay walkthrough plan](https://github.com/dantogno/tp/wiki/Gameplay-Walkthrough)
 # 10/26/2019
 * Initial project repo creation. I have a bit of a backlog of design conversation I can fill in, mainly reflecting conversation I posted on a Slack server to get feedback from trusted collaborators.
+* I got hung up a bit on deciding on a template / Unity version. Android prereqs are much easier to install on 2019, so I went with 2019.2 instead of 2018.4 LTS (which is a recommended version for Oculus). 
+* While I'd like to try LWRP for performance on Quest (Android mobile), a lot of stuff still doesn't work for it, including assets I may want to use such as the fluid sim (and most things on the asset store, really).
+* Also, it turns out post-processing doesn't work as expected on Oculus. Seems to cause tearing issues and some effects just don't work. This is a result of the multi-camera setup for VR. There may be workarounds, but I was sinking too much time into and needed to start prototyping. So I just went with the plain "3D" template for max compatibility with so much tech I've never used.
+* Turns out hinge joints don't work with the Oculus SDK grabbables (they just turn the object into a kinematic rigidbody which dislodges the hinge). This is important for my toilet lid gameplay.
+# 10/27/2019
+* Trying to avoid writing a complex physics solution for the hinge. Going to try and see about NewtonVR, an open source VR physics SDK. If that doesn't work, I may have to redesign around the problem. I don't think I have time to solve it on my own, which could take a week.
