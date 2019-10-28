@@ -23,3 +23,4 @@
 * Turns out hinge joints don't work with the Oculus SDK grabbables (they just turn the object into a kinematic rigidbody which dislodges the hinge). This is important for my toilet lid gameplay. 
 # 10/27/2019
 * Trying to avoid writing a complex physics solution for the hinge. Going to try and see about NewtonVR, an open source VR physics SDK. If that doesn't work, I may have to redesign around the problem. I don't think I have time to solve it on my own, which could take a week.
+* NewtonVR didn't work. I discovered a new SDK called VRTK which seems to have the most community behind it. I tried to get the "stable" v3.3 to work, couldn't figure out an input issue, moved on to the new v4, which I was actually able to get working. Perhaps this is a way forward.
