@@ -37,3 +37,6 @@
 * I do need the toilet to be perhaps a bit unrealistically high, to make it a bit easier to plunge your head into. We'll see how that shapes out down the road...
 * Realized I'm going to have to build my own flusher lever / button. We'll see how that goes! Lever could just work like the other "RotationalDriveFacades" in my game (door, toilet lid). Have to make sure it's easy enough to grab though. Perhaps button is more usable?
 * I need to add the sink and hand dryer to the greybox (or at least just block it out) to settle on scale. If I'm going to include these things, I feel like I ought to use them for something in gameplay... We'll see. There was an idea of the hand dryer coming on as a scare. I think it would be funny to check if the player washes their hands as an after action review element, but that's probably out of scope. Could just be mis-en-scene for now...
+* I also had a thought today about the rules for peeing:
+  1. Door has to be closed
+  1. Toilet lid has to be up
