@@ -5,15 +5,19 @@
 * Also, I investigated fluid simulation in Unity. This seems to be the best bet: https://assetstore.unity.com/packages/tools/physics/obi-fluid-63067
   * Unfortunately, this will not work in LWRP either :(
 * So it's looking like built-in renderer for this project. The downside to this, in theory, is worse performance and no shader graph.
+
 # 10/23/2019
 * I'm curious about the design problem of a game that uses six degrees of freedom 1:1 motion tracking exclusively for player locomotion and camera control needing to block the player from physically moving their real body through collision in the virtual world. Do you stop them and sever the 1:1 connection? Does this disorient people or make them sick? A colleague suggested possibly turning off rendering the world until they stop "cheating."
 * I also think this idea of peering into/through/behind opaque surfaces could be pretty terrifying. You don't know when you're going to pierce the threshold and see what's beyond, and it creates a suspenseful moment. 
 * A game idea could be about peering through portals. 
 * I also think you could make a game about walking through walls, like Nightcrawler from Marvel, for example.
+
 # 10/24/2019
 * Was able to get Unity samples working on the Oculus Quest. Turns out Android dev is much easier post Unity 2019, as the JDK / Android SDK can be automatically downloaded and configured in Unity Hub. That's great!
+
 # 10/25/2019
 * Created initial [gameplay walkthrough plan](https://github.com/dantogno/tp/wiki/Gameplay-Walkthrough)
+
 # 10/26/2019
 * Initial project repo creation. I have a bit of a backlog of design conversation I can fill in, mainly reflecting conversation I posted on a Slack server to get feedback from trusted collaborators.
 * I got hung up a bit on deciding on a template / Unity version. Android prereqs are much easier to install on 2019, so I went with 2019.2 instead of 2018.4 LTS (which is a recommended version for Oculus). 
@@ -28,3 +32,7 @@
 * I think I'll write some backstory to put maybe on an itch.io page but I don't think it needs to be so much in the game. Something about being on a road trip on spring break driving through the night to New Orleans, trying to make it in one stretch without stopping for the night. Drinking lots of energy drinks to stay awake. This is something I did in undergrad and I remember some creepy bathrooms with seemingly no one else present at the gas station, lots of bugs flying around outside, and no other buildings or cars in sight. 
 * Spent some time thinking about how the experience should start. Maybe you start inside the bathroom, that's the easiest route for a minimum viable product. Then the door out could lead to a black (or white?) expanse that isn't fully defined to make dev easier but still give the player a functional door and exit from the bathroom for closure.
 
+# 10/29/2019
+* I've got a greybox bathroom built, but I'm still working on the scale. I'm used to making things too big for first person games (relative to real scale), so it's interesting to now need to make scale pretty physically accurate with 6DOF VR. I also need the bathroom to be as small as possible so that I can show the game at a crowded event without roping off a huge area of the floorplan for my play area.
+* I do need the toilet to be perhaps a bit unrealistically high, to make it a bit easier to plunge your head into. We'll see how that shapes out down the road...
+* Realized I'm going to have to build my own flusher lever / button. We'll see how that goes! Lever could just work like the other "RotationalDriveFacades" in my game (door, toilet lid). Have to make sure it's easy enough to grab though. Perhaps button is more usable?
