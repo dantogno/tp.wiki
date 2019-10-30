@@ -40,3 +40,8 @@
 * I also had a thought today about the rules for peeing:
   1. Door has to be closed
   1. Toilet lid has to be up
+
+# 10/30/2019
+* Doing some thinking about how peeing should work. I think ideally the particle stream should emit from an area around the player's groin (fixed in this position relative to the player), and the player should not need to have a controller in the emitter area to trigger the emission. Ideally, if the player turns their head past some sort of bounding box, the emitter will rotate to stay with the bounding box, kind of like how turning the camera worked with the Wii-mote in first person Wii games. 
+* I'm not sure what button should trigger the emission. Perhaps a face button as opposed to a trigger. I want to reserve the trigger and grip buttons for grabbing and hand movements.
+* Trying to decide if I should take the plunge on this [fluid simulation asset](https://assetstore.unity.com/packages/tools/physics/obi-fluid-63067). It could enhance the interactivity and immersion of the experience (you can pee on stuff more convincingly), but there are big questions on performance in VR / mobile. Plus the particles will literally accumulate in the toilet bowl. I guess I'd have to set a limit so old ones disappear before the bowl starts overflowing (though overflowing could be a neat, gross effect). I also want to avoid trying to create a real drainage system in my toilet and environment models. We'll see. I think it might be neat to create a real drainage system in the floor with a grade leading down to a drain. We'll see. I guess the peeing is the central feature of the game (at least ostensibly), so maybe it makes sense to invest in it.
