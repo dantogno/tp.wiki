@@ -50,3 +50,4 @@
 * I guess I'll make any face button trigger the particle effect for now. I don't think I'll need to use more than one face button, so in order to minimize chances of player hitting the wrong button, I will make them all do the one thing you can do (pee).
 * Working on reducing size of the room as much as possible to make the game easier to play in a tight space (e.g. crowded show floor, my office, etc.). Realized I could move the dryer to the back wall where the doorway is and buy myself more room to reduce the length of the room itself. ![](https://i.imgur.com/6RFtaSI.png)
 * I might need to let the player adjust the force of the peeing based on an analog axis rather than a binary on/off button.
+* https://youtu.be/DPXzGoOt0ZI
