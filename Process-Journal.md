@@ -56,3 +56,4 @@
 * Had to visit grandma's house, didn't get any work done over the weekend!
 * Discovered newly released Death Stranding has a pee mechanic. Could be a good UI reference: https://youtu.be/pId-kE2Eui8
 * I'm trying to decide on how to handle UI for peeing. Do I need a limit to how much you can pee? Do you need to finish peeing before you can trigger the end / next step in the game?
+* Trying to decide the next thing to work on. Went through the [gameplay walkthrough](https://github.com/dantogno/tp/wiki/Gameplay-Walkthrough). Trying to identify what is absolutely mandatory. I think I should work on getting the toilet seat to fall down since I've already invested in making it on a functional hinge. Hopefully it just involves adding a force, we'll see!
