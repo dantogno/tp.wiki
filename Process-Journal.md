@@ -51,3 +51,8 @@
 * Working on reducing size of the room as much as possible to make the game easier to play in a tight space (e.g. crowded show floor, my office, etc.). Realized I could move the dryer to the back wall where the doorway is and buy myself more room to reduce the length of the room itself. ![](https://i.imgur.com/6RFtaSI.png)
 * I might need to let the player adjust the force of the peeing based on an analog axis rather than a binary on/off button.
 * https://youtu.be/DPXzGoOt0ZI
+
+# 11/04/2019
+* Had to visit grandma's house, didn't get any work done over the weekend!
+* Discovered newly released Death Stranding has a pee mechanic. Could be a good UI reference: https://youtu.be/pId-kE2Eui8
+* I'm trying to decide on how to handle UI for peeing. Do I need a limit to how much you can pee? Do you need to finish peeing before you can trigger the end / next step in the game?
