@@ -61,3 +61,7 @@
 * I added gamepad support for axis-controlled pee testing in editor, and experimented with low power pee streams to see if I can get the pee to not appear to swivel around at low power. I think moving the source of the pee stream behind the player a bit could help disguise the issue. The issue I believe stems from noise in the particle system, which is kind of a cool effect so I'm going to try and preserve it if possible.
 * Got the lid falling mechanic working. Now, when to trigger it? I'll test triggering it when the player walks next to the toilet.
 * I need a way to know when the player opens or closes the lid, so I'm going to try using a trigger. The trigger will only detect stuff on a specific layer that the toilet lid is on. I think I'll make another one to tell when the lid is fully open.
+* Working on my poop demon. He has to pop out when the player starts opening the toilet lid. Needs to be gross and kind of funny. Small enough to fit into toilet. And free!
+  * https://assetstore.unity.com/packages/3d/true-horror-crawler-70609
+  * https://assetstore.unity.com/packages/3d/characters/creatures/pbr-orc-pig-109248
+  * The pig is pretty damn funny but the crawler guy has better animations so I think I'll go with it for now.
