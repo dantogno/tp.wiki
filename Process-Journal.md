@@ -67,3 +67,4 @@
   * The pig is pretty damn funny but the crawler guy has better animations so I think I'll go with it for now.
 * Got the demon working with some good scale and animations. How do I deal with him popping open the lid when the player still has it grabbed? That could cause some physics issues. Will explore what happens when I add a force to the lid while the player is grabbing it... Maybe I temporarily change the limits of the hinge so it can't close too far while the demon is there?
 * I could also try putting the demon as a child of an object with a collider and a spring joint and having him try to force up the toilet lid.
+* Got the demon working with the spring joint technique. Next I need to add a flush lever and make him defeatable by flushing. I'd love to have the player be able to beat him back by peeing on him, but that's probably out of scope.
