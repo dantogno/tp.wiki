@@ -67,4 +67,8 @@
   * The pig is pretty damn funny but the crawler guy has better animations so I think I'll go with it for now.
 * Got the demon working with some good scale and animations. How do I deal with him popping open the lid when the player still has it grabbed? That could cause some physics issues. Will explore what happens when I add a force to the lid while the player is grabbing it... Maybe I temporarily change the limits of the hinge so it can't close too far while the demon is there?
 * I could also try putting the demon as a child of an object with a collider and a spring joint and having him try to force up the toilet lid.
-* Got the demon working with the spring joint technique. Next I need to add a flush lever and make him defeatable by flushing. I'd love to have the player be able to beat him back by peeing on him, but that's probably out of scope.
+* Got the demon working with the spring joint technique. Next I need to add a flush lever and make him defeatable by flushing. I'd love to have the player be able to beat him back by peeing on him, but that's probably out of scope. I'd want a "hit" animation, and he'd have to get pushed down a bit each time a particle hit him.
+
+# 11/5/2019
+* For the flush, I'm going to use the same VRTK rotator thing as my door and toilet lid. I believe it has a feature where it can broadcast events if it reaches certain points in it's range of motion. When it gets pushed far enough, I'll have a flush function that turns off my constant force component that is lifting my monster up, which will cause him to drop down. I'll also turn off the spring joint, which is keeping him bound to a limited area, like a jack in the box. Then I'll play a little swirling and scaling animation on him :) 
+* After that, I'll need to work on the gate crashing down around the door. For the gate, I'd love it too look a bit ethereal or magical, as that is it's nature. We'll see. 
