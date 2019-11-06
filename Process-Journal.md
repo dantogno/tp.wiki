@@ -76,3 +76,4 @@
 # 11/6/2019
 * Working on the flusher. I'm thinking of using a Mirror's Edge type color coding where all the interactive stuff is red, and the other stuff is more muted or white.
 * The size and position of the flush lever is a bit of an issue. I need to make it easy to grab, but yet make it somewhat realistic. Will look for a good compromise, but in the end I will make a stupid looking, easier to grab lever if I have to.
+* Another possibility is making the hit box for the lever artificially large relative to the art. This could have other issues, we'll see.
