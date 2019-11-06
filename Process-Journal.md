@@ -78,3 +78,4 @@
 * The size and position of the flush lever is a bit of an issue. I need to make it easy to grab, but yet make it somewhat realistic. Will look for a good compromise, but in the end I will make a stupid looking, easier to grab lever if I have to.
 * Another possibility is making the hit box for the lever artificially large relative to the art. This could have other issues, we'll see.
 * The flusher is working! Now I will work on getting a portcullis style gate to crash down if the player tries to escape. The intent is to force the player to solve the toilet bowl portal puzzle.
+* I'd like the gate to appear spectral / supernatural. It would be cool if I could use shader graph :( Maybe just making it slightly transparent, with some fire particle effects from the same Unity Particle Pack thing I got the goop stream from.
