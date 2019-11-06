@@ -72,3 +72,7 @@
 # 11/5/2019
 * For the flush, I'm going to use the same VRTK rotator thing as my door and toilet lid. I believe it has a feature where it can broadcast events if it reaches certain points in it's range of motion. When it gets pushed far enough, I'll have a flush function that turns off my constant force component that is lifting my monster up, which will cause him to drop down. I'll also turn off the spring joint, which is keeping him bound to a limited area, like a jack in the box. Then I'll play a little swirling and scaling animation on him :) 
 * After that, I'll need to work on the gate crashing down around the door. For the gate, I'd love it too look a bit ethereal or magical, as that is it's nature. We'll see. 
+
+# 11/6/2019
+* Working on the flusher. I'm thinking of using a Mirror's Edge type color coding where all the interactive stuff is red, and the other stuff is more muted or white.
+* The size and position of the flush lever is a bit of an issue. I need to make it easy to grab, but yet make it somewhat realistic. Will look for a good compromise, but in the end I will make a stupid looking, easier to grab lever if I have to.
