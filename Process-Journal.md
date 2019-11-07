@@ -81,3 +81,7 @@
 * I'd like the gate to appear spectral / supernatural. It would be cool if I could use shader graph :( Maybe just making it slightly transparent, with some fire particle effects from the same Unity Particle Pack thing I got the goop stream from.
 * The way the gate works is that once the demon is summoned, if you try to "escape" (i.e. look at the door) the gate slams down. I should probably actually disable the door handle too now that I think about it. Technically you can probably walk through the wall as well. I may need to add a thick obstacle behind the door to make sure the screen stays black and you can't just walk all the way through the wall and appear outside.
 * Trying to figure out how to do the portal visuals. Going to try this volumetric lighting asset I got from Humble Bundle a while ago: https://assetstore.unity.com/packages/tools/particles-effects/aura-2-volumetric-lighting-fog-137148
+
+# 11/7/2019
+* My goal is to get the project done for the [Logan Theatre Playtest Party] event(http://www.thelogantheatre.com/content/A+Community+Playtesting+Event). I am running out of time to work before submissions are due, so I am going to review the form and see how to prioritize my work ahead of submission. Then I can return and work on other things before the event, which is six days after submissions are due.
+
