@@ -84,4 +84,5 @@
 
 # 11/7/2019
 * My goal is to get the project done for the [Logan Theatre Playtest Party] event(http://www.thelogantheatre.com/content/A+Community+Playtesting+Event). I am running out of time to work before submissions are due, so I am going to review the form and see how to prioritize my work ahead of submission. Then I can return and work on other things before the event, which is six days after submissions are due.
+* [hand dryer model](https://sketchfab.com/3d-models/hand-dryer-3b2e04748c694792b716b28fba6740ef)
 
