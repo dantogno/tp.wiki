@@ -89,3 +89,4 @@
 * [Ceiling light](https://sketchfab.com/3d-models/light-fixture-ceiling-recessed-269fd427629548a8a0949a6493c5b223). There are more choices, could go for a single light dangling from a cord, or a fluorescent light bank.
 * [Street light](https://sketchfab.com/3d-models/street-light-277ddb28304643feb49fed7889db570f)
 * [Door](https://sketchfab.com/3d-models/metal-door-mobile-586e8287df5f4155be1b295359dc6b23). Pretty good. Might need bathroom sign for it.
+* [dumpster](https://sketchfab.com/3d-models/dumpster-879-b4ba3370e0d54eaca099ffc59cff528d). Nice prop to block view past one side of building. Would like something to block the other side of the building.
