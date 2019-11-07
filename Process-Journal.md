@@ -87,3 +87,5 @@
 * [hand dryer model](https://sketchfab.com/3d-models/hand-dryer-3b2e04748c694792b716b28fba6740ef)
 * This is a good [emergency light / exit sign](https://sketchfab.com/3d-models/exit-the-bulding-in-an-oderly-fashion-9d3eef640f53408abe78e49eb728ad06). This way if I let the player turn the overhead light off / on, there will always be some light source.
 * [Ceiling light](https://sketchfab.com/3d-models/light-fixture-ceiling-recessed-269fd427629548a8a0949a6493c5b223). There are more choices, could go for a single light dangling from a cord, or a fluorescent light bank.
+* [Street light](https://sketchfab.com/3d-models/street-light-277ddb28304643feb49fed7889db570f)
+* [Door](https://sketchfab.com/3d-models/metal-door-mobile-586e8287df5f4155be1b295359dc6b23). Pretty good. Might need bathroom sign for it.
