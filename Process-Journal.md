@@ -93,3 +93,7 @@
 * [dumpster](https://sketchfab.com/3d-models/dumpster-879-b4ba3370e0d54eaca099ffc59cff528d). Nice prop to block view past one side of building. Would like something to block the other side of the building.
 * https://youtu.be/gx3-9zGUBfE
 * I tweaked the lights: moved dumpster and streetlight to better see them from inside the bathroom when you peer out the open the door.Reduced lights in bathroom to make outside seem more like a beacon of hope / light.
+* Did a quick playtest with Jessica. 
+  * She commented that the bathroom almost looks too nice. I agree.
+  * Discovered a bug where if you flush the toilet before the demon spawns, he dies before he spawns and never spawns.
+  * Also she wanted to press the face buttons and the grip / trigger to grab. So I need to remember to turn the debug lid close function off for the face buttons.
