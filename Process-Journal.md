@@ -98,3 +98,7 @@
   * Discovered a bug where if you flush the toilet before the demon spawns, he dies before he spawns and never spawns.
   * Also she wanted to press the face buttons and the grip / trigger to grab. So I need to remember to turn the debug lid close function off for the face buttons.
   * Also she thought the toilet lid was too hard to stay open.
+
+# 11/8/2019
+ * In my pursuit of fancier visuals, I'm trying to turn on linear color space. It was incompatible with my current graphics API. Trying to remove OPENGLES2 and use OPENGLES3.
+* Of course, now I need to start looking at performance :( https://youtu.be/N7UfYFq2Xq4
