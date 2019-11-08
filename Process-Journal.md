@@ -92,3 +92,4 @@
 * [Door](https://sketchfab.com/3d-models/metal-door-mobile-586e8287df5f4155be1b295359dc6b23). Pretty good. Might need bathroom sign for it.
 * [dumpster](https://sketchfab.com/3d-models/dumpster-879-b4ba3370e0d54eaca099ffc59cff528d). Nice prop to block view past one side of building. Would like something to block the other side of the building.
 * https://youtu.be/gx3-9zGUBfE
+* I tweaked the lights: moved dumpster and streetlight to better see them from inside the bathroom when you peer out the open the door.Reduced lights in bathroom to make outside seem more like a beacon of hope / light.
