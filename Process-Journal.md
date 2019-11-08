@@ -83,7 +83,7 @@
 * Trying to figure out how to do the portal visuals. Going to try this volumetric lighting asset I got from Humble Bundle a while ago: https://assetstore.unity.com/packages/tools/particles-effects/aura-2-volumetric-lighting-fog-137148
 
 # 11/7/2019
-* My goal is to get the project done for the [Logan Theatre Playtest Party] event(http://www.thelogantheatre.com/content/A+Community+Playtesting+Event). I am running out of time to work before submissions are due, so I am going to review the form and see how to prioritize my work ahead of submission. Then I can return and work on other things before the event, which is six days after submissions are due.
+* My goal is to get the project done for the [Logan Theatre Playtest Party event](http://www.thelogantheatre.com/content/A+Community+Playtesting+Event). I am running out of time to work before submissions are due, so I am going to review the form and see how to prioritize my work ahead of submission. Then I can return and work on other things before the event, which is six days after submissions are due.
 * [hand dryer model](https://sketchfab.com/3d-models/hand-dryer-3b2e04748c694792b716b28fba6740ef)
 * This is a good [emergency light / exit sign](https://sketchfab.com/3d-models/exit-the-bulding-in-an-oderly-fashion-9d3eef640f53408abe78e49eb728ad06). This way if I let the player turn the overhead light off / on, there will always be some light source.
 * [Ceiling light](https://sketchfab.com/3d-models/light-fixture-ceiling-recessed-269fd427629548a8a0949a6493c5b223). There are more choices, could go for a single light dangling from a cord, or a fluorescent light bank.
