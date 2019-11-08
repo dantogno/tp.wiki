@@ -97,3 +97,4 @@
   * She commented that the bathroom almost looks too nice. I agree.
   * Discovered a bug where if you flush the toilet before the demon spawns, he dies before he spawns and never spawns.
   * Also she wanted to press the face buttons and the grip / trigger to grab. So I need to remember to turn the debug lid close function off for the face buttons.
+  * Also she thought the toilet lid was too hard to stay open.
