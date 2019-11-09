@@ -106,3 +106,6 @@
 * Another thing I want to test, now that I'm not using the Oculus integration camera, I wonder if post processing works...
 * I spent a lot of time trying to get post processing working. It didn't render in the left eye. I was able to fix this by switching to single pass rendering in the XR settings. Now the question is, what is the performance impact? In theory, single pass is more efficient from what I've read.
 * Also, I have an idea to make the scene appear dirtier and grimey. I can possibly use Polybrush to blend a dirt texture into my wall, or maybe even paint vertex colors to create darker shades.
+
+# 11/9/2019
+* Found a helpful article on mobile VR settings for oculus. I'm not sure if it was written for the quest, but maybe I'll use it as a baseline: https://developer.oculus.com/blog/tech-note-unity-settings-for-mobile-vr/
