@@ -103,3 +103,4 @@
  * In my pursuit of fancier visuals, I'm trying to turn on linear color space. It was incompatible with my current graphics API. Trying to remove OPENGLES2 and use OPENGLES3.
 * Of course, now I need to start looking at performance :( https://youtu.be/N7UfYFq2Xq4
 * On Medium settings I get 72. On Very High I get 45. Need to stay at 72 per Oculus guidelines.
+* Another thing I want to test, now that I'm not using the Oculus integration camera, I wonder if post processing works...
