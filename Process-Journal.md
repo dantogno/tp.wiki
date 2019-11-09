@@ -105,3 +105,4 @@
 * On Medium settings I get 72. On Very High I get 45. Need to stay at 72 per Oculus guidelines.
 * Another thing I want to test, now that I'm not using the Oculus integration camera, I wonder if post processing works...
 * I spent a lot of time trying to get post processing working. It didn't render in the left eye. I was able to fix this by switching to single pass rendering in the XR settings. Now the question is, what is the performance impact? In theory, single pass is more efficient from what I've read.
+* Also, I have an idea to make the scene appear dirtier and grimey. I can possibly use Polybrush to blend a dirt texture into my wall, or maybe even paint vertex colors to create darker shades.
