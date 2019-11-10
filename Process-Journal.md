@@ -122,3 +122,7 @@
 * Another option is to use the controller models to represent the hands. But this is less immersive. It does allow me to print the function of the buttons in VR to help guide the player. But that is extra work and it's probably hard to show the grip and trigger buttons as clearly as the face buttons anyway (I'm not using the face buttons!).
 * There's a lot of baggage in that Oculus integration Unity package that I don't need, I'm nervous about it.
 * I noticed there's no collision on my merged bathroom geometry. I tried adding a mesh collider, it works, but I think I can get the fade to black effect to work better if I make custom collision geometry that is thicker than the walls, extending out into the out of bounds area.
+* I found some good resources for getting the Oculus integration setup with VRTK 4: 
+  * https://www.youtube.com/watch?v=uZ1VBWSlOnc
+  * https://www.youtube.com/watch?v=b6wDNOQy3rg
+* I had a former student working at a VR company ask me why VRTK as opposed to SteamVR. My answer: that's just what I found first! I think I assumed SteamVR wouldn't work on the Quest / Oculus, but I think that assumption may have been wrong. I imagine SteamVR is well documented and feature-rich. I do like the event driven and generic setup of VRTK, and I think it may be useful for cross platform development. But it is very new and undocumented, so that's tough. I think next time I will look more into SteamVR just to see how it works.
