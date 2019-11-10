@@ -109,3 +109,13 @@
 
 # 11/9/2019
 * Found a helpful article on mobile VR settings for oculus. I'm not sure if it was written for the quest, but maybe I'll use it as a baseline: https://developer.oculus.com/blog/tech-note-unity-settings-for-mobile-vr/
+* Used all of those settings from the article and switched to baked lighting. Looks ok. It will be a problem if I want a light to turn on and off, but that can wait.
+* Added the flythrough cam from the default Unity project templates for facilitating screen shots.
+* Added some of Aaron's sound effects, they really add to the experience. The demon jump scare is awesome now. I'll need to add some events in the animation to trigger sounds for the demon attack. I might need to ask for a demon screaming in pain sound while he gets flushed down :)
+
+# 11/10/2019
+* Today's the submission deadline! The game is looking good, I want to get the portal and better hands in for a video.
+* Then I'll think about creating a branch with post processing to get some nice screen shots.
+* The outside looks a little weak too. Would be great to have like a fog mask the parts of the level you shouldn't see past, not sure how that effects performance. I think it could add a nice dreamlike element.
+* Also, the cement slab is too plain and uniform. I could maybe touch it up with polybrush to break up the uniformity and help it appear more natural.
+* For the hands, I'm thinking the Mickey Mouse gloved hands from the Oculus integration make sense. Otherwise I'd consider the hands of a black person if I could find them. If I'm making women experience a bit of disphoria from peeing like a man, perhaps I should make myself feel a bit in another body through race.
