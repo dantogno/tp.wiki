@@ -126,4 +126,4 @@
   * https://www.youtube.com/watch?v=uZ1VBWSlOnc
   * https://www.youtube.com/watch?v=b6wDNOQy3rg
 * I had a former student working at a VR company ask me why VRTK as opposed to SteamVR. My answer: that's just what I found first! I think I assumed SteamVR wouldn't work on the Quest / Oculus, but I think that assumption may have been wrong. I imagine SteamVR is well documented and feature-rich. I do like the event driven and generic setup of VRTK, and I think it may be useful for cross platform development. But it is very new and undocumented, so that's tough. I think next time I will look more into SteamVR just to see how it works.
-* This video has useful info for getting the note to orient a specific way when it's grabbed, which will be important to make sure it's always readable when the player grabs it.
+* This video has useful info for getting the note to orient a specific way when it's grabbed, which will be important to make sure it's always readable when the player grabs it. https://youtu.be/WnM-VrIdyMM
