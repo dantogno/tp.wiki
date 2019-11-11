@@ -132,3 +132,6 @@
 * The portal from [Realistic Effects Pack 4](https://assetstore.unity.com/packages/vfx/particles/spells/realistic-effects-pack-4-85675) actually worked. I had to set it up to loop by adjusting a curve, and delete a bunch of elements I didn't want to use. Then I had to delete a bloom shader to get it to build.
 * I wanted to get flies hovering around the street light to add a bit to the atmosphere. I was able to repurpose the "dust motes" effect from the Unity Particle Pack and it worked pretty well. Have to see how visible they are.
 * I also found a "ground fog" effect in the Unity Particle Pack that I want to try in use to obscure the edge of the world and add a less abrupt transition to the background. I also think this will help create a nice dream-like effect, which makes sense for the experience.
+* I have the portal spawning once the demon has flushed and the gate has come down and the player looks at the toilet. It's pretty cool. 
+* I might need to add something to make sure the lid is open when the portal is open.
+* I'm also concerned people won't instinctively stick their heads into the toilet portal (not surprising). Maybe a note could fly out of the toilet with instructions to peer in?
