@@ -129,3 +129,4 @@
 * This video has useful info for getting the note to orient a specific way when it's grabbed, which will be important to make sure it's always readable when the player grabs it. https://youtu.be/WnM-VrIdyMM?t=1887
 * I have confirmed that if you put an OVR Local Avatar prefab in, you need to enter the app ID from Oculus dev dashboard to get the hands to show up (Presumably in the Oculus Avatar Settings, but possibly also in the Oculus Settings).
 * Maybe the joystick should control pee? Otherwise the index finger on the hand will move when you pee if it's bound to tigger as it is currently. We'll see.
+* The portal from [Realistic Effects Pack 4](https://assetstore.unity.com/packages/vfx/particles/spells/realistic-effects-pack-4-85675) actually worked. I had to set it up to loop by adjusting a curve, and delete a bunch of elements I didn't want to use. Then I had to delete a bloom shader to get it to build.
