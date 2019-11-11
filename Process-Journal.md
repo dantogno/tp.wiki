@@ -135,3 +135,11 @@
 * I have the portal spawning once the demon has flushed and the gate has come down and the player looks at the toilet. It's pretty cool. 
 * I might need to add something to make sure the lid is open when the portal is open.
 * I'm also concerned people won't instinctively stick their heads into the toilet portal (not surprising). Maybe a note could fly out of the toilet with instructions to peer in?
+* I also like the idea of a note flying out saying "Stop peeing in our dimension." I think the Simpsons had a joke like that in the first Treehouse of Horror episode about the haunted house.
+
+# 11/11/19
+* I submitted the game info and [website](http://tp.nightcitygames.com/) that Mike made for the game yesterday. I have until Saturday the 16th to finish the game itself. I hope they select us to compete in the contest!
+* Today I am working on getting the "peer into the portal" behavior to work. 
+  * The idea is to use the VRTK collision fader behavior to fade the world to black when you peer into the toilet portal, then reveal a new scene to the player representing what's inside the new dimension they are viewing into.
+* By far the worse part of this is having to make a build anytime I want to test on the device. It makes iteration painfully slow. Supposedly the Oculus Link feature will fix this. Too bad it's not out yet.
+
