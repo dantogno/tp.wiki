@@ -149,4 +149,5 @@
   1. Only change the facade of the portal (color change), but don't actually switch what the portal leads to until the player has accomplished the objective within that portal. This forces players through the content in order, but is less realistic. 
 * I think I should go with whichever will be easier. I'll have to decide about that...
 * Alright, I have gotten through number 15 on this list: https://github.com/dantogno/tp/wiki/Gameplay-Walkthrough Almost there!
+* There is bug where the rigidbody becomes kinematic if I take it from the portal and back in. I am also worried about the player tossing it out of the portal before their head is out, and it falls through the floor while the floor is turned off. I need to wait to turn gravity on until the floor turns back on.
 
