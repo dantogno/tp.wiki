@@ -144,13 +144,21 @@
 * By far the worse part of this is having to make a build anytime I want to test on the device. It makes iteration painfully slow. Supposedly the Oculus Link feature will fix this. Too bad it's not out yet. At least it gives me time to grade during all the builds!
 * Thinking about how to accomplish throwing a note out of the portal. It seems weird to just have a page of paper fly out, and the physics of it would be tough. But if it were a balled up page or a paper airplane, I'd have to have at least a model swap to have it switch to an unfolded page with text the player could read when they grab it. That could be easy or hard, I'm not sure with the whole VRTK stuff. Another idea is to have a clipboard fly out. That makes sense to be able to be tossed and doesn't need to be unfolded. Just in case, here's a [clipboard model](https://sketchfab.com/3d-models/clipboard-a37158f20ccf436483029e8295629738)
 * While I'm waiting for builds, I found a (seemingly low poly?) [key model](https://sketchfab.com/3d-models/rust-key-dbba2fadae1b48adb03c62123a4babcf). I really need to learn more about 3D art and what's reasonable specs for performance in terms of polys, verts, tris, etc.
+
 * Thinking about the dimension change. There are two approaches I can think of. 
   1. I can have distinct portals with specific contents. Each time you flush, you move to the next active portal. This is more realistic, but could result in skipping content.
   1. Only change the facade of the portal (color change), but don't actually switch what the portal leads to until the player has accomplished the objective within that portal. This forces players through the content in order, but is less realistic. 
 * I think I should go with whichever will be easier. I'll have to decide about that...
 * Alright, I have gotten through number 15 on this list: https://github.com/dantogno/tp/wiki/Gameplay-Walkthrough Almost there!
 * There is bug where the rigidbody becomes kinematic if I take it from the portal and back in. I am also worried about the player tossing it out of the portal before their head is out, and it falls through the floor while the floor is turned off. I need to wait to turn gravity on until the floor turns back on.
+
+# 11/12/2019
+* We got accepted to the show! I asked for 8' x 8' to show the game, which would allow us to walk outside and inside. They said that's too much. I get it, it does get crazy crowded. We'll see how much room we can steal. I think worse case scenario you never go outside. If that's the case, I might start the door open and the player a bit in front of in the doorway.
+* Refactored all the portal dimension stuff to use events and support multiple dimensions. It seems to be working! I need to test adding a new dimension, but I might not have time today because of teaching / office hours.
 * Deciding colors for portals. 
   * Note dimension is first. I'll make it red because it's the most demonic and ominous.
   * Jump scare dimension is second. I'll make it green because I think it's still ominous and cool looking but probably the least demonic (to disarm the player).
   * Last is the key dimension. I'll make it purple. Purple looks neat, too.
+
+# 11/13/2019
+* Charlie has delivered some music stingers. Have to figure out how to play them with the right timing and volume to sound right with other concurrent sound effects from the demon.
