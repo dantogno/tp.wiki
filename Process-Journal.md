@@ -162,3 +162,5 @@
 
 # 11/13/2019
 * Charlie has delivered some music stingers. Have to figure out how to play them with the right timing and volume to sound right with other concurrent sound effects from the demon.
+* There is a bad bug where the collider on the note can jam against my other rigidbodies while being grabbed and mess them up forever (such as the toilet seat). I either need to make the toilet seat always up forever after the portal opens, or probably better, just turn collision on the note and key off while they are grabbed. Or I could put the note and key on physics layers that don't collide with the rotating joints.
+* I also need to bring the fade out the world trigger for the portal up higher so that the world fades out before the player camera clips through the portal visual effect and shows the inside of the toilet bowl (and not the gateway to hell).
