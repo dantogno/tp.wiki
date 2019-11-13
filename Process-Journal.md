@@ -150,4 +150,7 @@
 * I think I should go with whichever will be easier. I'll have to decide about that...
 * Alright, I have gotten through number 15 on this list: https://github.com/dantogno/tp/wiki/Gameplay-Walkthrough Almost there!
 * There is bug where the rigidbody becomes kinematic if I take it from the portal and back in. I am also worried about the player tossing it out of the portal before their head is out, and it falls through the floor while the floor is turned off. I need to wait to turn gravity on until the floor turns back on.
-
+* Deciding colors for portals. 
+  * Note dimension is first. I'll make it red because it's the most demonic and ominous.
+  * Jump scare dimension is second. I'll make it green because I think it's still ominous and cool looking but probably the least demonic (to disarm the player).
+  * Last is the key dimension. I'll make it purple. Purple looks neat, too.
