@@ -164,8 +164,16 @@
 * Charlie has delivered some music stingers. Have to figure out how to play them with the right timing and volume to sound right with other concurrent sound effects from the demon.
 * There is a bad bug where the collider on the note can jam against my other rigidbodies while being grabbed and mess them up forever (such as the toilet seat). I either need to make the toilet seat always up forever after the portal opens, or probably better, just turn collision on the note and key off while they are grabbed. Or I could put the note and key on physics layers that don't collide with the rotating joints.
 * I also need to bring the fade out the world trigger for the portal up higher so that the world fades out before the player camera clips through the portal visual effect and shows the inside of the toilet bowl (and not the gateway to hell).
-
-# 11/14/2019
 * I am going to use state machine behaviours for playing the demon audio clips. I can't really use events because the animations are read only. I guess that has to do with how they were exported by whomever made the asset. SMBs will work.
 * I think I'm at the point where it will be useful to start logging issues / bugs. I'm noticing things to adjust but don't want to lose focus on completing the critical path.
-* I think I have finished the critical path gameplay! I just need to get a starting and ending screen in now!
+
+# 11/14/2019
+* I think I have finished the critical path gameplay!
+* The question is, polish (sound design, frame rate, bugs), or add the credits and ending screens?
+* I think the gate open sound effect is essential feedback, so that's a priority.
+* I also think an ending of some sort is essential feedback.
+* The logo and title track are strong assets, I'd love to incorporate them into the title screen. People do judge a book by the cover and I don't have a ton of content, so using this helps pad the experience a bit and presents it through a favorable lens.
+* I'd also like to an intro scene between title and gameplay where I load the Oculus touch controllers hand avatars and have the player practice the grip and trigger buttons.
+* On that note, I still suspect the grip button is tough for players so I would like to make it so that the trigger AND grip do the same thing, and the joystick pees. We'll see if I have time to get that figured out.
+* The judges don't play the game. Also I don't want to have a monitor with gameplay casted to it for the public to see because I'd like to keep the jump scares and experience in general mysterious and surprising. It would be amazing if I could mask the play area behind curtains or a fake bathroom facade. If we had a bigger show, I'd do it. I think that would build intrigue and block spoilers. It would allow us to use some physical props for environmental storytelling, which is cool.
+
