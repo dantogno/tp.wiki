@@ -181,5 +181,5 @@
 
 # 11/15/2019
 * Crunch time. Pokemon is dying to be played but I need to get this done! I have time to work today before and after work, and tomorrow before the show. Priorities are the ending, title screen, progression stopping bugs (not sure if there are any?) and making the bathroom as small as possibly to work in the show, then probably performance / optimization, any other sounds I can implement, and lighting / visual polish. Yikes!
-
+* Just so I don't forget for the credits, here is the font we are using: https://fonts.google.com/specimen/PT+Serif?selection.family=PT+Serif
 
