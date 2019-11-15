@@ -182,4 +182,5 @@
 # 11/15/2019
 * Crunch time. Pokemon is dying to be played but I need to get this done! I have time to work today before and after work, and tomorrow before the show. Priorities are the ending, title screen, progression stopping bugs (not sure if there are any?) and making the bathroom as small as possibly to work in the show, then probably performance / optimization, any other sounds I can implement, and lighting / visual polish. Yikes!
 * Just so I don't forget for the credits, here is the font we are using: https://fonts.google.com/specimen/PT+Serif?selection.family=PT+Serif
+* My understanding is that UI has to be world space in VR. That means my world space credits UI won't show up over my camera overlay that fades out to black. I'll have to either delete all of my gameobjects in the scene or load in a new scene with the credits asynchronously, unload the old scene, keep the music and player with don't destroy on load. Then kill the overlay and the player should effectively see the credits only at that point. I think I'll attach them to the player's head so their always front and center.
 
