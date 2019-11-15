@@ -177,4 +177,9 @@
 * On that note, I still suspect the grip button is tough for players so I would like to make it so that the trigger AND grip do the same thing, and the joystick pees. We'll see if I have time to get that figured out.
 * The judges don't play the game. Also I don't want to have a monitor with gameplay casted to it for the public to see because I'd like to keep the jump scares and experience in general mysterious and surprising. It would be amazing if I could mask the play area behind curtains or a fake bathroom facade. If we had a bigger show, I'd do it. I think that would build intrigue and block spoilers. It would allow us to use some physical props for environmental storytelling, which is cool.
 * I'll try and handle the ending like this: once the gate is unlocked, you have to open the door past a certain threshold and the screen fades to black. roll credits. I'd like to make them walk outside, but we might not have room? Maybe I should try with a physical player body trigger first, that's easier...
+* I think I need to work on the manifest some, make sure I'm prepared for the "misogyny" criticism that may come from only peeing standing up (it's mainly a budget / schedule constraint, but I think there's interesting observations to make about dysphoria in VR), and prepare a good elevator pitch for the show. Not my strong suit!
+
+# 11/15/2019
+* Crunch time. Pokemon is dying to be played but I need to get this done! I have time to work today before and after work, and tomorrow before the show. Priorities are the ending, title screen, progression stopping bugs (not sure if there are any?) and making the bathroom as small as possibly to work in the show, then probably performance / optimization, any other sounds I can implement, and lighting / visual polish. Yikes!
+
 
