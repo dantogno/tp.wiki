@@ -186,3 +186,5 @@
 * On second thought, attaching it to the head feels not so good. We'll see. I need to at least set the Y based on the head Y because of the variable camera height depending on the player height.
 * It would be incredible if you could pee on the letters and knock them down like in Smash Bros. Not happening today!
 * There is a devastating period after of unresponsiveness in Unity after making (or cancelling!) a build. Not sure what the problem is. Maybe it's ILC2PP. I shouldn't have turned that on so early. I'm scared to switch back now.
+* Credits is working ok. I'd love to have a title screen where it had an establishing shot of the gas station and gave people a chance to get oriented. I'd love to show the oculus controller avatars and teach the controls before players start the real level and the controllers are replaced by the hand avatars. No time :(
+* After playtesting, I went ahead and made the index trigger and the grip/hand triggers both grab, and moved pee to analog stick. I think people will just naturally use those triggers to grab, despite what oculus might wish.
