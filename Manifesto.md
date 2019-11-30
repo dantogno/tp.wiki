@@ -1,4 +1,6 @@
 * The goal is to create a creepy, uncomfortable experience in VR, tapered by some of the goofy tropes of the horror genre.
+* Create a horror experience akin to some of the campy and gross horror films of the 80s and 90s.
+* Use the 1:1 physical immersion afforded by 6DOF virtual reality to emphasize these themes, by asking the player to physically partake in uncomfortable or gross scenarios.
 * I like the idea of a bathroom setting because bathrooms can easily be gross, strange, and lonely. We are vulnerable with our pants down, and body functions are gross.
 * Plus one of the principal challenges of the early VR medium is movement. It is to my advantage to devise a scenario where minimal player locomotion is required, and what is can be handled via the 6DOF 1:1 motion tracking capabilities of the VR hardware.
 * I like the name "Terror Piss" because it's absurd and gross and evokes the campy horror genre. But it's almost too explicit for me to attach my name to! Luckily a friend, Charlie Hoyt, came up with an abbreviation, T.P., which works perfectly as it also functions as a play on the title of the infamous cancelled demo P.T., which fits, as Charlie summarized our gameplay as P.T. in a bathroom. Given that T.P. already evokes another common bathroom term, the name seems to check all the right boxes.
