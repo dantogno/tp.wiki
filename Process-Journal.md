@@ -212,3 +212,17 @@
   1. There was also some feedback about the face to black upon entering the portal. I think some didn't understand that once the world faded black you had to keep going deeper into the toilet to get to the inner world. I like the idea of a transition, but maybe, usability-wise (which I do think is #1 in most cases), it's better to just instantly pop into the portal inner world.
   1. People also wanted to aim the pee. I think the easiest solution is the analog stick, which is part of why I moved the feature to that control. But I didn't have the time to add good aiming. It would be something to add if I revisit the project.
   1. I had a couple of people talk about using render textures and cameras to get a fancier portal effect, like in the game Portal. I agree this would be cool. But I was concerned about trying it in VR on mobile (performance, etc.). In the end, it is a bell and whistle that I didn't want to sink a bunch of time into chasing if it wasn't certain to pay off, especially since I literally finished the game about 10 minutes before the show 😉 
+
+# 12/7/2019
+* I decided to do some revisions / additions based on playtest feedback, even though I wanted to be done with the project after the show. Essentially, I want to add more interactivity (the things that look interactive should be interactive). I'd love to get the demon interactive with the pee, but that one is going to be hard.
+* The other big thing is that everyone wanted to aim the pee, so I'm going to take a stab at that.
+* Finally, I got the obi fluid thing on sale, so I'm going to try incorporating it. I'm very concerned about performance, plus I think I'll have to rework the way that collision is detected with particles. But I do believe it will enhance immersion quite a bit to have realistic fluid physics.
+* Another idea I have is a "score."
+  1. Did you remember to shut the bathroom door before peeing?
+  1. How much pee went in the toilet vs not in the toilet
+  1. Time to solve the puzzle / beat the game (playtime)
+  1. Did you wash your hands?
+  1. Did you turn the sink back off?
+* Based on the score, I could have an alternative ending (jump scare when you open the door or not). 
+* I could show the user their score and possibly let them share it somehow. Maybe create a leaderboard. This is a lot of work so I don't know if I'll ever get there. But I think the game has a lot of potential for people to want to stream it and share it. So devices to play that up would be good.
+ 
