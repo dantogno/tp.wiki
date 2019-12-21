@@ -226,9 +226,13 @@
 * Based on the score, I could have an alternative ending (jump scare when you open the door or not). 
 * I could show the user their score and possibly let them share it somehow. Maybe create a leaderboard. This is a lot of work so I don't know if I'll ever get there. But I think the game has a lot of potential for people to want to stream it and share it. So devices to play that up would be good.
 
+# 12/14/19
+* I got the sink and hand dryer working, and made the dumb valve everyone tried to mess with just come off in your hand and start spewing gunk.
+* I spent a few hours on the obi fluid physics stuff, but I don't think I can get the performance to where it needs to be for quest. Sadly, I'm going to have to drop this premise for now at least.
+
 # 12/21/19
 * I have some time to work on the game before I show it to some friends and family over the holidays.
 * I also want to try and get it hosted on side quest before break is over. There may be a lot of new quest owners looking for a dumb free game.
 * I still think the last piece of the puzzle is scoring / achievements to add some replayability and more cause to share playthroughs.
 * I was thinking about the [awards in Goldeneye](https://goldeneye.fandom.com/wiki/Awards). That was always fun, in that some of them were not necessarily related to winning, and it gave all the players a bit of suspense and mystery and reward at the end of a match.
- 
+ * I'd also like to work on improving the visuals and allowing you to interact more with the demon. I won't have time for all of that now.
