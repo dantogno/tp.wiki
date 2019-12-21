@@ -236,3 +236,4 @@
 * I still think the last piece of the puzzle is scoring / achievements to add some replayability and more cause to share playthroughs.
 * I was thinking about the [awards in Goldeneye](https://goldeneye.fandom.com/wiki/Awards). That was always fun, in that some of them were not necessarily related to winning, and it gave all the players a bit of suspense and mystery and reward at the end of a match.
  * I'd also like to work on improving the visuals and allowing you to interact more with the demon. I won't have time for all of that now.
+* Oh the other easy thing I want to do is make the hitboxes on some of the interactive objects larger. Or perhaps just make the hitbox on the player's hands larger (that way I don't need to worry about things looking weird when interacting with a hitbox larger than the physical representation of the object. For example, pee hitting six inches above the visual of the toilet, etc.).
