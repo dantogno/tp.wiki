@@ -1,7 +1,17 @@
+### Game design and programming 
+[David Antognoli](
+
+### Visual design
+[Michael Vaughn Green](https://michaelvaughngreen.com/)
+
+### Sound design
+[Aaron Baer](https://aaronbaer.com/)
+
+Original soundtrack by [Haddonfield A.V.](https://haddonfieldav.bandcamp.com/releases)
 
 T.P. was made with [Unity](https://unity.com/) and [VRTK](https://vrtoolkit.readme.io/)
 
-# External art assets
+### External art assets
 - [Unity Particle Pack](https://assetstore.unity.com/packages/e'ssentials/tutorial-projects/unity-particle-pack-127325)
 - [True Horror Crawler](https://assetstore.unity.com/packages/3d/true-horror-crawler-70609)
 - [Hand dryer](https://sketchfab.com/3d-models/hand-dryer-3b2e04748c694792b716b28fba6740ef)
