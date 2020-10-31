@@ -1,5 +1,5 @@
 
-T.P. was made with [Unity](https://unity.com/)and [VRTK](https://vrtoolkit.readme.io/)
+T.P. was made with [Unity](https://unity.com/) and [VRTK](https://vrtoolkit.readme.io/)
 
 # External art assets
 - [Unity Particle Pack](https://assetstore.unity.com/packages/e'ssentials/tutorial-projects/unity-particle-pack-127325)
