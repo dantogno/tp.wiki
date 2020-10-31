@@ -1,5 +1,5 @@
 ### Game design and programming 
-[David Antognoli](
+[David Antognoli](https://www.davidantognoli.com/)
 
 ### Visual design
 [Michael Vaughn Green](https://michaelvaughngreen.com/)
