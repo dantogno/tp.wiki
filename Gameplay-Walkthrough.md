@@ -1,3 +1,5 @@
+This documentation outlines the gameplay vision and will guide development.
+
 1. Enter bathroom
 1. Turn on lights
 1. Open toilet lid
