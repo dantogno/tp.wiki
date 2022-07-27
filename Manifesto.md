@@ -1,4 +1,11 @@
-* The goal is to create a creepy, uncomfortable experience in VR, tapered by some of the goofy tropes of the horror genre.
+This game is designed for public exhibition and explores how the VR medium can provide two key elements for this setting: intuitive controls for unfamiliar players and attraction ([Rouse 2016](https://link.springer.com/chapter/10.1007/978-3-319-48279-8_9)).
+
+The gameplay primarily involves simple, everyday interactions such as opening doors and picking things up. The familiar interfaces of the bathroom environment help players intuitively understand what interactions are possible ([Antognoli and Fisher 2021](https://ieeexplore.ieee.org/document/9619132)). The player uses their body to control their virtual avatar with motion controls that directly correspond with physical space. If you want to move in the game, you simply move in real life. If you want to grab something in the game, you move your hand toward it in physical space and squeeze the controller. The virtual environment is a small bathroom designed to fit within the physical footprint of the space it is exhibited in.
+The signature interaction of the game involves the player dunking their head into a virtual toilet where a portal to another dimension has opened. Players’ responses to this taboo interaction, and the unusual display of players enacting it, enhance the public spectacle of the gameplay.
+
+![image](https://user-images.githubusercontent.com/3150710/181391203-f71e811a-2192-478e-a3d3-0446258b4b2c.png)
+
+* My goal is to create a creepy, uncomfortable experience in VR, tapered by some of the goofy tropes of the horror genre.
 * Create a horror experience akin to some of the campy and gross horror films of the 80s and 90s.
 * Use the 1:1 physical immersion afforded by 6DOF virtual reality to emphasize these themes, by asking the player to physically partake in uncomfortable or gross scenarios.
 * I like the idea of a bathroom setting because bathrooms can easily be gross, strange, and lonely. We are vulnerable with our pants down, and body functions are gross.
