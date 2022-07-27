@@ -6,4 +6,6 @@ Please explore the links below as well as the materials on the right sidebar for
 
 * [Process Journal](https://github.com/dantogno/tp/wiki/Process-Journal)
 
+* [Commit history](https://github.com/dantogno/tp/commits/master) 
+
 
